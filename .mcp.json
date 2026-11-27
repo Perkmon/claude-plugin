@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "perkmon": {
+      "type": "http",
+      "url": "https://perkmon.app/mcp"
+    }
+  }
+}

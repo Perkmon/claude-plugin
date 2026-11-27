@@ -1,0 +1,17 @@
+{
+  "name": "perkmon",
+  "version": "0.1.0",
+  "description": "Use Perkmon's credit card benefit tools in Claude Code through the Perkmon MCP server.",
+  "author": {
+    "name": "Perkmon"
+  },
+  "homepage": "https://perkmon.app",
+  "repository": "https://github.com/Perkmon/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "perkmon",
+    "credit-cards",
+    "benefits",
+    "mcp"
+  ]
+}

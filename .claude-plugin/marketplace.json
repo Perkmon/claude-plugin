@@ -1,0 +1,15 @@
+{
+  "name": "perkmon",
+  "description": "Perkmon plugin for Claude Code.",
+  "owner": {
+    "name": "Perkmon"
+  },
+  "plugins": [
+    {
+      "name": "perkmon",
+      "source": "./",
+      "description": "Use Perkmon's credit card benefit tools in Claude Code through the Perkmon MCP server.",
+      "version": "0.1.0"
+    }
+  ]
+}
