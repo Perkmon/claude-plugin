@@ -2,13 +2,14 @@
   "name": "perkmon",
   "description": "Perkmon plugin for Claude Code.",
   "owner": {
-    "name": "Perkmon"
+    "name": "Mujaka LLC (Perkmon)",
+    "email": "support@perkmon.com"
   },
   "plugins": [
     {
       "name": "perkmon",
       "source": "./",
-      "description": "Use Perkmon's credit card benefit tools in Claude Code through the Perkmon MCP server.",
+      "description": "Look up public card benefits and FX fees, and read your Perkmon cards, benefit usage and deadlines after OAuth approval. Five read-only launch tools.",
       "version": "0.1.0"
     }
   ]
