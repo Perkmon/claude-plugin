@@ -23,10 +23,11 @@ The first submission includes five read-only tools:
 - `get_my_benefit_status`: read your current benefit usage after OAuth approval.
 - `list_upcoming_deadlines`: read your upcoming deadlines after OAuth approval.
 
-Personal tools require a successful Perkmon OAuth connection. Production personal
-connection acceptance is pending; tool discovery alone does not prove working
-personal access. `which_card_for` and `mark_benefit_used` are excluded from this
-first submission. The plugin does not recommend which card to use or change your data.
+Personal tools require a Perkmon OAuth connection (`mcpPrivateToolsEnabled` on
+in Production; automated OAuth, read-tool, isolation and revoke/reconnect
+acceptance verified 2026-12-19 UTC). `which_card_for` and `mark_benefit_used`
+are excluded from this first submission. The plugin does not recommend which
+card to use or change your data.
 
 Publisher: **Mujaka LLC (Perkmon)**, the same identity used for Perkmon on the
 App Store and Google Play (Play display name: **Mujaka**).
