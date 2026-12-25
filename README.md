@@ -33,4 +33,4 @@ Publisher: **Mujaka LLC (Perkmon)**, the same identity used for Perkmon on the
 App Store and Google Play (Play display name: **Mujaka**).
 Support: **support@perkmon.com**.
 
-[Privacy Policy](https://perkmon.app/privacy) · [Terms of Service](https://perkmon.app/terms)
+[Privacy Policy](https://perkmon.com/privacy) · [Terms of Service](https://perkmon.com/terms)
